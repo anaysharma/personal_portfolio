@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Anay Sharma - Web Developer</title>
-    <meta name="description" content="Full Stack Web Developer from India with 5 years of experience." />
+    <meta name="description" content="Full Stack Developer specializing in React, FastAPI, PostgreSQL, and financial web applications." />
     <link rel="icon" href="/icon.png" />
     <link rel="stylesheet" href="/styles/output.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -15,6 +15,11 @@
     />
   </head>
   <body class="antialiased">
+    <!-- Gradient mesh background -->
+    <div class="gradient-mesh" aria-hidden="true"></div>
+    <!-- Mouse-following glow -->
+    <div class="mouse-glow" id="mouse-glow" aria-hidden="true"></div>
+
     <main class="max-w-3xl mx-auto px-6 sm:px-8 lg:px-12">
       <!-- Hero Section -->
       <header id="intro" class="min-h-screen flex items-center py-24">
@@ -23,8 +28,7 @@
             <p class="text-xs text-muted-foreground tracking-widest uppercase">Portfolio / 2026</p>
             <h1 class="text-4xl sm:text-5xl font-light tracking-tight leading-tight">Anay Sharma</h1>
             <p class="text-base text-muted-foreground leading-relaxed max-w-md">
-              Full Stack Developer crafting scalable applications at the intersection of design, technology, and
-              performance.
+              Full Stack Developer building scalable financial web applications with React, FastAPI, and PostgreSQL.
             </p>
           </div>
 
@@ -57,11 +61,11 @@
             <div class="flex flex-wrap gap-2">
               <span
                 class="px-3 py-1.5 text-xs text-muted-foreground border border-border/60 rounded-md hover:border-muted-foreground/40 transition-colors"
-                >Next.js</span
+                >React</span
               >
               <span
                 class="px-3 py-1.5 text-xs text-muted-foreground border border-border/60 rounded-md hover:border-muted-foreground/40 transition-colors"
-                >React</span
+                >Next.js</span
               >
               <span
                 class="px-3 py-1.5 text-xs text-muted-foreground border border-border/60 rounded-md hover:border-muted-foreground/40 transition-colors"
@@ -73,7 +77,35 @@
               >
               <span
                 class="px-3 py-1.5 text-xs text-muted-foreground border border-border/60 rounded-md hover:border-muted-foreground/40 transition-colors"
+                >Node.js</span
+              >
+              <span
+                class="px-3 py-1.5 text-xs text-muted-foreground border border-border/60 rounded-md hover:border-muted-foreground/40 transition-colors"
                 >PostgreSQL</span
+              >
+              <span
+                class="px-3 py-1.5 text-xs text-muted-foreground border border-border/60 rounded-md hover:border-muted-foreground/40 transition-colors"
+                >MongoDB</span
+              >
+              <span
+                class="px-3 py-1.5 text-xs text-muted-foreground border border-border/60 rounded-md hover:border-muted-foreground/40 transition-colors"
+                >Redis</span
+              >
+              <span
+                class="px-3 py-1.5 text-xs text-muted-foreground border border-border/60 rounded-md hover:border-muted-foreground/40 transition-colors"
+                >ClickHouse</span
+              >
+              <span
+                class="px-3 py-1.5 text-xs text-muted-foreground border border-border/60 rounded-md hover:border-muted-foreground/40 transition-colors"
+                >WebSockets</span
+              >
+              <span
+                class="px-3 py-1.5 text-xs text-muted-foreground border border-border/60 rounded-md hover:border-muted-foreground/40 transition-colors"
+                >AWS</span
+              >
+              <span
+                class="px-3 py-1.5 text-xs text-muted-foreground border border-border/60 rounded-md hover:border-muted-foreground/40 transition-colors"
+                >Python</span
               >
             </div>
           </div>
@@ -81,45 +113,52 @@
       </header>
 
       <!-- Work Section -->
-      <section id="work" class="py-24 sm:py-32">
+      <section id="work" class="py-24 sm:py-32 reveal">
         <div class="space-y-16">
           <div class="space-y-4">
             <p class="text-xs text-muted-foreground tracking-widest uppercase">Experience</p>
             <h2 class="text-2xl sm:text-3xl font-light">Selected Work</h2>
           </div>
 
-          <div class="space-y-12">
+          <div class="space-y-12 reveal-stagger">
             <article class="group grid grid-cols-[80px_1fr] gap-6 sm:gap-8">
               <div class="text-sm text-muted-foreground tabular-nums pt-0.5">2024</div>
               <div class="space-y-3 pb-12">
                 <div>
                   <h3 class="text-base font-medium">Software Developer</h3>
-                  <p class="text-sm text-muted-foreground">Eulogik</p>
+                  <p class="text-sm text-muted-foreground">Eulogik · Bhopal</p>
                 </div>
-                <p class="text-sm text-muted-foreground leading-relaxed">
-                  Building trading and financial software solutions with focus on options strategies and portfolio
-                  analytics.
-                </p>
+                <ul class="text-sm text-muted-foreground leading-relaxed space-y-1.5">
+                  <li>Develop full-stack financial web applications using React, FastAPI, PostgreSQL and Redis.</li>
+                  <li>Designed REST APIs and backend services powering portfolio management and trading workflows.</li>
+                  <li>Built reusable frontend components and responsive dashboards consuming real-time APIs.</li>
+                  <li>Optimized SQL queries, backend performance and asynchronous processing for scalable applications.</li>
+                  <li>Collaborated with engineers to review code, debug production issues and deliver new features using Git workflows.</li>
+                </ul>
                 <div class="flex flex-wrap gap-1.5 pt-2">
                   <span class="text-[11px] text-muted-foreground/70">React</span>
                   <span class="text-[11px] text-muted-foreground/40">·</span>
                   <span class="text-[11px] text-muted-foreground/70">FastAPI</span>
                   <span class="text-[11px] text-muted-foreground/40">·</span>
                   <span class="text-[11px] text-muted-foreground/70">PostgreSQL</span>
+                  <span class="text-[11px] text-muted-foreground/40">·</span>
+                  <span class="text-[11px] text-muted-foreground/70">Redis</span>
                 </div>
               </div>
             </article>
 
             <article class="group grid grid-cols-[80px_1fr] gap-6 sm:gap-8">
-              <div class="text-sm text-muted-foreground tabular-nums pt-0.5">2024</div>
-              <div class="space-y-3 pb-12">
+              <div class="text-sm text-muted-foreground tabular-nums pt-0.5">2023</div>
+              <div class="space-y-3">
                 <div>
-                  <h3 class="text-base font-medium">Web Developer</h3>
-                  <p class="text-sm text-muted-foreground">TechIncept</p>
+                  <h3 class="text-base font-medium">Web Developer Intern</h3>
+                  <p class="text-sm text-muted-foreground">TechIncept · Bhopal</p>
                 </div>
-                <p class="text-sm text-muted-foreground leading-relaxed">
-                  Developed career guidance web app with 2000+ daily active members and ERP systems.
-                </p>
+                <ul class="text-sm text-muted-foreground leading-relaxed space-y-1.5">
+                  <li>Developed React and TypeScript based ERP and career guidance platforms.</li>
+                  <li>Built frontend modules, authentication, notifications and backend API integrations.</li>
+                  <li>Implemented responsive interfaces used by 2000+ daily active users.</li>
+                </ul>
                 <div class="flex flex-wrap gap-1.5 pt-2">
                   <span class="text-[11px] text-muted-foreground/70">React</span>
                   <span class="text-[11px] text-muted-foreground/40">·</span>
@@ -129,106 +168,47 @@
                 </div>
               </div>
             </article>
-
-            <article class="group grid grid-cols-[80px_1fr] gap-6 sm:gap-8">
-              <div class="text-sm text-muted-foreground tabular-nums pt-0.5">2023</div>
-              <div class="space-y-3 pb-12">
-                <div>
-                  <h3 class="text-base font-medium">React Developer</h3>
-                  <p class="text-sm text-muted-foreground">Boostup Digital</p>
-                </div>
-                <p class="text-sm text-muted-foreground leading-relaxed">
-                  Debugged and maintained fullstack web apps, guided team of 9 developers.
-                </p>
-                <div class="flex flex-wrap gap-1.5 pt-2">
-                  <span class="text-[11px] text-muted-foreground/70">React</span>
-                  <span class="text-[11px] text-muted-foreground/40">·</span>
-                  <span class="text-[11px] text-muted-foreground/70">JavaScript</span>
-                  <span class="text-[11px] text-muted-foreground/40">·</span>
-                  <span class="text-[11px] text-muted-foreground/70">CSS</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="group grid grid-cols-[80px_1fr] gap-6 sm:gap-8">
-              <div class="text-sm text-muted-foreground tabular-nums pt-0.5">2023</div>
-              <div class="space-y-3">
-                <div>
-                  <h3 class="text-base font-medium">Full Stack Engineer</h3>
-                  <p class="text-sm text-muted-foreground">College360 · Freelance</p>
-                </div>
-                <p class="text-sm text-muted-foreground leading-relaxed">
-                  University search and counseling platform with filtering and application workflows.
-                </p>
-                <div class="flex flex-wrap gap-1.5 pt-2">
-                  <span class="text-[11px] text-muted-foreground/70">Next.js</span>
-                  <span class="text-[11px] text-muted-foreground/40">·</span>
-                  <span class="text-[11px] text-muted-foreground/70">Express</span>
-                  <span class="text-[11px] text-muted-foreground/40">·</span>
-                  <span class="text-[11px] text-muted-foreground/70">MongoDB</span>
-                </div>
-              </div>
-            </article>
           </div>
         </div>
       </section>
 
       <!-- Projects Section -->
-      <section id="projects" class="py-24 sm:py-32">
+      <section id="projects" class="py-24 sm:py-32 reveal">
         <div class="space-y-16">
           <div class="space-y-4">
             <p class="text-xs text-muted-foreground tracking-widest uppercase">Projects</p>
             <h2 class="text-2xl sm:text-3xl font-light">Selected Projects</h2>
           </div>
 
-          <div class="space-y-6">
+          <div class="space-y-6 reveal-stagger">
             <a
-              href="https://app-siya.tempdemo.co/"
+              href="https://derivatives.datatokenapi.com"
               target="_blank"
               rel="noopener noreferrer"
               class="group block py-6 transition-colors"
             >
               <div class="grid grid-cols-[80px_1fr_auto] gap-6 sm:gap-8 items-start">
-                <span class="text-sm text-muted-foreground tabular-nums">2025</span>
+                <span class="text-sm text-muted-foreground tabular-nums">2026</span>
                 <div class="space-y-2">
                   <h3 class="text-base font-medium group-hover:text-muted-foreground transition-colors">
-                    Trading Platform (Siya)
+                    Fastr Z-14
                   </h3>
                   <p class="text-sm text-muted-foreground leading-relaxed">
-                    Complete trading solution with option chains, market heatmap, and strategy builder.
+                    Full-stack portfolio management and algorithmic trading platform with RESTful APIs, WebSocket-based real-time communication, and scalable microservices.
                   </p>
-                </div>
-                <svg
-                  class="size-4 text-muted-foreground/50 group-hover:text-foreground transition-colors mt-1"
-                  xmlns="http://www.w3.org/2000/svg"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.5"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M7 17L17 7" />
-                  <path d="M7 7h10v10" />
-                </svg>
-              </div>
-            </a>
-
-            <a
-              href="https://pms.tradefastr.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="group block py-6 transition-colors"
-            >
-              <div class="grid grid-cols-[80px_1fr_auto] gap-6 sm:gap-8 items-start">
-                <span class="text-sm text-muted-foreground tabular-nums">2025</span>
-                <div class="space-y-2">
-                  <h3 class="text-base font-medium group-hover:text-muted-foreground transition-colors">
-                    Portfolio Management System
-                  </h3>
-                  <p class="text-sm text-muted-foreground leading-relaxed">
-                    Order placement system with stop loss and target functionality.
-                  </p>
+                  <div class="flex flex-wrap gap-1.5 pt-1">
+                    <span class="text-[11px] text-muted-foreground/70">React</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">Redux</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">FastAPI</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">PostgreSQL</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">Redis</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">ClickHouse</span>
+                  </div>
                 </div>
                 <svg
                   class="size-4 text-muted-foreground/50 group-hover:text-foreground transition-colors mt-1"
@@ -253,14 +233,21 @@
               class="group block py-6 transition-colors"
             >
               <div class="grid grid-cols-[80px_1fr_auto] gap-6 sm:gap-8 items-start">
-                <span class="text-sm text-muted-foreground tabular-nums">2025</span>
+                <span class="text-sm text-muted-foreground tabular-nums">2026</span>
                 <div class="space-y-2">
                   <h3 class="text-base font-medium group-hover:text-muted-foreground transition-colors">
-                    X-Ray Analytics
+                    Stock X-Ray
                   </h3>
                   <p class="text-sm text-muted-foreground leading-relaxed">
-                    Trading insights with Sharpe ratio, Treynor, Alpha, Beta calculations.
+                    Financial analytics platform with interactive dashboards, portfolio analytics, statistical calculations, and technical indicators.
                   </p>
+                  <div class="flex flex-wrap gap-1.5 pt-1">
+                    <span class="text-[11px] text-muted-foreground/70">React</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">FastAPI</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">PostgreSQL</span>
+                  </div>
                 </div>
                 <svg
                   class="size-4 text-muted-foreground/50 group-hover:text-foreground transition-colors mt-1"
@@ -279,7 +266,7 @@
             </a>
 
             <a
-              href="https://screener-app.datatokenapi.com"
+              href="https://siya.datatokenapi.com"
               target="_blank"
               rel="noopener noreferrer"
               class="group block py-6 transition-colors"
@@ -288,11 +275,145 @@
                 <span class="text-sm text-muted-foreground tabular-nums">2025</span>
                 <div class="space-y-2">
                   <h3 class="text-base font-medium group-hover:text-muted-foreground transition-colors">
-                    Market Screener
+                    Siya
                   </h3>
                   <p class="text-sm text-muted-foreground leading-relaxed">
-                    Technical screening with pgpool-2 caching and fast data lookup.
+                    Production-grade options analytics app with responsive dashboards, real-time market visualization, option chains, strategy builder, and payoff charts.
                   </p>
+                  <div class="flex flex-wrap gap-1.5 pt-1">
+                    <span class="text-[11px] text-muted-foreground/70">React</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">FastAPI</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">PostgreSQL</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">ApexCharts</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">WebSockets</span>
+                  </div>
+                </div>
+                <svg
+                  class="size-4 text-muted-foreground/50 group-hover:text-foreground transition-colors mt-1"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 17L17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </div>
+            </a>
+
+            <a
+              href="https://mis.datatokenapi.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group block py-6 transition-colors"
+            >
+              <div class="grid grid-cols-[80px_1fr_auto] gap-6 sm:gap-8 items-start">
+                <span class="text-sm text-muted-foreground tabular-nums">2025</span>
+                <div class="space-y-2">
+                  <h3 class="text-base font-medium group-hover:text-muted-foreground transition-colors">
+                    MIS
+                  </h3>
+                  <p class="text-sm text-muted-foreground leading-relaxed">
+                    Scalable market intelligence platform with optimized PostgreSQL queries, materialized views, and caching for faster reporting.
+                  </p>
+                  <div class="flex flex-wrap gap-1.5 pt-1">
+                    <span class="text-[11px] text-muted-foreground/70">React</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">FastAPI</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">PostgreSQL</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">pgpool-II</span>
+                  </div>
+                </div>
+                <svg
+                  class="size-4 text-muted-foreground/50 group-hover:text-foreground transition-colors mt-1"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 17L17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </div>
+            </a>
+
+            <a
+              href="https://pms.datatokenapi.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group block py-6 transition-colors"
+            >
+              <div class="grid grid-cols-[80px_1fr_auto] gap-6 sm:gap-8 items-start">
+                <span class="text-sm text-muted-foreground tabular-nums">2025</span>
+                <div class="space-y-2">
+                  <h3 class="text-base font-medium group-hover:text-muted-foreground transition-colors">
+                    PMS (Portfolio Management System)
+                  </h3>
+                  <p class="text-sm text-muted-foreground leading-relaxed">
+                    Full-stack portfolio management app supporting order placement, stop-loss, target management, and portfolio tracking with real-time dashboards.
+                  </p>
+                  <div class="flex flex-wrap gap-1.5 pt-1">
+                    <span class="text-[11px] text-muted-foreground/70">React</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">FastAPI</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">PostgreSQL</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">REST APIs</span>
+                  </div>
+                </div>
+                <svg
+                  class="size-4 text-muted-foreground/50 group-hover:text-foreground transition-colors mt-1"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 17L17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </div>
+            </a>
+
+            <a
+              href="https://apt.shiksha"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group block py-6 transition-colors"
+            >
+              <div class="grid grid-cols-[80px_1fr_auto] gap-6 sm:gap-8 items-start">
+                <span class="text-sm text-muted-foreground tabular-nums">2025</span>
+                <div class="space-y-2">
+                  <h3 class="text-base font-medium group-hover:text-muted-foreground transition-colors">
+                    APT Replay
+                  </h3>
+                  <p class="text-sm text-muted-foreground leading-relaxed">
+                    Full-stack EdTech platform for online course delivery, secure video hosting, and content management with Next.js and FastAPI.
+                  </p>
+                  <div class="flex flex-wrap gap-1.5 pt-1">
+                    <span class="text-[11px] text-muted-foreground/70">Next.js</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">FastAPI</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">PostgreSQL</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">AWS S3</span>
+                  </div>
                 </div>
                 <svg
                   class="size-4 text-muted-foreground/50 group-hover:text-foreground transition-colors mt-1"
@@ -321,38 +442,19 @@
                 <div class="space-y-2">
                   <h3 class="text-base font-medium group-hover:text-muted-foreground transition-colors">College360</h3>
                   <p class="text-sm text-muted-foreground leading-relaxed">
-                    University search and counseling platform with filtering workflows.
+                    Responsive full-stack education platform for university search, counselling, and admission workflows with advanced filtering.
                   </p>
-                </div>
-                <svg
-                  class="size-4 text-muted-foreground/50 group-hover:text-foreground transition-colors mt-1"
-                  xmlns="http://www.w3.org/2000/svg"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.5"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M7 17L17 7" />
-                  <path d="M7 7h10v10" />
-                </svg>
-              </div>
-            </a>
-
-            <a
-              href="https://auth.datatokenapi.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="group block py-6 hover:border-muted-foreground/30 transition-colors"
-            >
-              <div class="grid grid-cols-[80px_1fr_auto] gap-6 sm:gap-8 items-start">
-                <span class="text-sm text-muted-foreground tabular-nums">2026</span>
-                <div class="space-y-2">
-                  <h3 class="text-base font-medium group-hover:text-muted-foreground transition-colors">
-                    DataTokenAPI SSO
-                  </h3>
-                  <p class="text-sm text-muted-foreground leading-relaxed">Single Sign On authentication service.</p>
+                  <div class="flex flex-wrap gap-1.5 pt-1">
+                    <span class="text-[11px] text-muted-foreground/70">React</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">TailwindCSS</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">Recoil</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">Express.js</span>
+                    <span class="text-[11px] text-muted-foreground/40">·</span>
+                    <span class="text-[11px] text-muted-foreground/70">MongoDB</span>
+                  </div>
                 </div>
                 <svg
                   class="size-4 text-muted-foreground/50 group-hover:text-foreground transition-colors mt-1"
@@ -373,8 +475,33 @@
         </div>
       </section>
 
+      <!-- Education Section -->
+      <section id="education" class="py-24 sm:py-32 reveal">
+        <div class="space-y-16">
+          <div class="space-y-4">
+            <p class="text-xs text-muted-foreground tracking-widest uppercase">Education</p>
+            <h2 class="text-2xl sm:text-3xl font-light">Academic Background</h2>
+          </div>
+
+          <div class="space-y-12 reveal-stagger">
+            <article class="group grid grid-cols-[80px_1fr] gap-6 sm:gap-8">
+              <div class="text-sm text-muted-foreground tabular-nums pt-0.5">2024</div>
+              <div class="space-y-3">
+                <div>
+                  <h3 class="text-base font-medium">B.Tech, Computer Science Engineering</h3>
+                  <p class="text-sm text-muted-foreground">Rajiv Gandhi Prodyogiki Vishwavidyalaya · Bhopal</p>
+                </div>
+                <p class="text-sm text-muted-foreground leading-relaxed">
+                  Graduated in 2024 with a focus on computer science fundamentals and software engineering.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <!-- Contact Section -->
-      <section class="py-24 sm:py-32">
+      <section class="py-24 sm:py-32 reveal">
         <div class="space-y-16">
           <div class="space-y-4">
             <p class="text-xs text-muted-foreground tracking-widest uppercase">Contact</p>
@@ -486,6 +613,7 @@
     </main>
 
     <script>
+      // Theme toggle
       const toggle = document.getElementById('theme-toggle');
       const sunIcon = document.getElementById('sun-icon');
       const moonIcon = document.getElementById('moon-icon');
@@ -508,6 +636,63 @@
       });
 
       updateIcons();
+
+      // Scroll reveal with IntersectionObserver
+      const revealElements = document.querySelectorAll('.reveal, .reveal-stagger');
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
+      );
+
+      revealElements.forEach((el) => revealObserver.observe(el));
+
+      // Mouse glow follow
+      const mouseGlow = document.getElementById('mouse-glow');
+      let mouseX = 0;
+      let mouseY = 0;
+      let glowX = 0;
+      let glowY = 0;
+
+      document.addEventListener('mousemove', (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        mouseGlow.classList.add('active');
+      });
+
+      document.addEventListener('mouseleave', () => {
+        mouseGlow.classList.remove('active');
+      });
+
+      function animateGlow() {
+        glowX += (mouseX - glowX) * 0.08;
+        glowY += (mouseY - glowY) * 0.08;
+        mouseGlow.style.transform = `translate(${glowX - 300}px, ${glowY - 300}px)`;
+        requestAnimationFrame(animateGlow);
+      }
+
+      animateGlow();
+
+      // Parallax mesh on scroll
+      const mesh = document.querySelector('.gradient-mesh::before') || document.querySelector('.gradient-mesh');
+      let lastScroll = 0;
+
+      window.addEventListener('scroll', () => {
+        const scrollY = window.scrollY;
+        const delta = scrollY - lastScroll;
+        lastScroll = scrollY;
+
+        if (mesh) {
+          const offset = scrollY * 0.03;
+          document.documentElement.style.setProperty('--mesh-y', `${offset}px`);
+        }
+      }, { passive: true });
     </script>
   </body>
 </html>
