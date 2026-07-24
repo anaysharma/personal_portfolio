@@ -15,11 +15,6 @@
     />
   </head>
   <body class="antialiased">
-    <!-- Gradient mesh background -->
-    <div class="gradient-mesh" aria-hidden="true"></div>
-    <!-- Mouse-following glow -->
-    <div class="mouse-glow" id="mouse-glow" aria-hidden="true"></div>
-
     <main class="max-w-3xl mx-auto px-6 sm:px-8 lg:px-12">
       <!-- Hero Section -->
       <header id="intro" class="min-h-screen flex items-center py-24">
@@ -113,7 +108,7 @@
       </header>
 
       <!-- Work Section -->
-      <section id="work" class="py-24 sm:py-32 reveal">
+      <section id="work" class="py-24 sm:py-32">
         <div class="space-y-16">
           <div class="space-y-4">
             <p class="text-xs text-muted-foreground tracking-widest uppercase">Experience</p>
@@ -173,14 +168,14 @@
       </section>
 
       <!-- Projects Section -->
-      <section id="projects" class="py-24 sm:py-32 reveal">
+      <section id="projects" class="py-24 sm:py-32">
         <div class="space-y-16">
           <div class="space-y-4">
             <p class="text-xs text-muted-foreground tracking-widest uppercase">Projects</p>
             <h2 class="text-2xl sm:text-3xl font-light">Selected Projects</h2>
           </div>
 
-          <div class="space-y-6 reveal-stagger">
+          <div class="space-y-6">
             <a
               href="https://derivatives.datatokenapi.com"
               target="_blank"
@@ -476,14 +471,14 @@
       </section>
 
       <!-- Education Section -->
-      <section id="education" class="py-24 sm:py-32 reveal">
+      <section id="education" class="py-24 sm:py-32">
         <div class="space-y-16">
           <div class="space-y-4">
             <p class="text-xs text-muted-foreground tracking-widest uppercase">Education</p>
             <h2 class="text-2xl sm:text-3xl font-light">Academic Background</h2>
           </div>
 
-          <div class="space-y-12 reveal-stagger">
+          <div class="space-y-12">
             <article class="group grid grid-cols-[80px_1fr] gap-6 sm:gap-8">
               <div class="text-sm text-muted-foreground tabular-nums pt-0.5">2024</div>
               <div class="space-y-3">
@@ -501,7 +496,7 @@
       </section>
 
       <!-- Contact Section -->
-      <section class="py-24 sm:py-32 reveal">
+      <section class="py-24 sm:py-32">
         <div class="space-y-16">
           <div class="space-y-4">
             <p class="text-xs text-muted-foreground tracking-widest uppercase">Contact</p>
@@ -567,132 +562,9 @@
       <!-- Footer -->
       <footer class="py-12 border-t border-border/40">
         <div class="flex justify-between items-center">
-          <p class="text-xs text-muted-foreground">© 2026 Anay Sharma</p>
-          <button
-            id="theme-toggle"
-            class="p-2 text-muted-foreground hover:text-foreground transition-colors"
-            aria-label="Toggle theme"
-          >
-            <svg
-              id="sun-icon"
-              class="size-4 hidden"
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.5"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <circle cx="12" cy="12" r="4" />
-              <path d="M12 2v2" />
-              <path d="M12 20v2" />
-              <path d="m4.93 4.93 1.41 1.41" />
-              <path d="m17.66 17.66 1.41 1.41" />
-              <path d="M2 12h2" />
-              <path d="M20 12h2" />
-              <path d="m6.34 17.66-1.41 1.41" />
-              <path d="m19.07 4.93-1.41 1.41" />
-            </svg>
-            <svg
-              id="moon-icon"
-              class="size-4"
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.5"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-            </svg>
-          </button>
+          <p class="text-xs text-muted-foreground">&copy; 2026 Anay Sharma</p>
         </div>
       </footer>
     </main>
-
-    <script>
-      // Theme toggle
-      const toggle = document.getElementById('theme-toggle');
-      const sunIcon = document.getElementById('sun-icon');
-      const moonIcon = document.getElementById('moon-icon');
-      let isDark = true;
-
-      function updateIcons() {
-        if (isDark) {
-          sunIcon.classList.remove('hidden');
-          moonIcon.classList.add('hidden');
-        } else {
-          sunIcon.classList.add('hidden');
-          moonIcon.classList.remove('hidden');
-        }
-      }
-
-      toggle.addEventListener('click', () => {
-        isDark = !isDark;
-        document.documentElement.classList.toggle('dark', isDark);
-        updateIcons();
-      });
-
-      updateIcons();
-
-      // Scroll reveal with IntersectionObserver
-      const revealElements = document.querySelectorAll('.reveal, .reveal-stagger');
-      const revealObserver = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('visible');
-              revealObserver.unobserve(entry.target);
-            }
-          });
-        },
-        { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
-      );
-
-      revealElements.forEach((el) => revealObserver.observe(el));
-
-      // Mouse glow follow
-      const mouseGlow = document.getElementById('mouse-glow');
-      let mouseX = 0;
-      let mouseY = 0;
-      let glowX = 0;
-      let glowY = 0;
-
-      document.addEventListener('mousemove', (e) => {
-        mouseX = e.clientX;
-        mouseY = e.clientY;
-        mouseGlow.classList.add('active');
-      });
-
-      document.addEventListener('mouseleave', () => {
-        mouseGlow.classList.remove('active');
-      });
-
-      function animateGlow() {
-        glowX += (mouseX - glowX) * 0.08;
-        glowY += (mouseY - glowY) * 0.08;
-        mouseGlow.style.transform = `translate(${glowX - 300}px, ${glowY - 300}px)`;
-        requestAnimationFrame(animateGlow);
-      }
-
-      animateGlow();
-
-      // Parallax mesh on scroll
-      const mesh = document.querySelector('.gradient-mesh::before') || document.querySelector('.gradient-mesh');
-      let lastScroll = 0;
-
-      window.addEventListener('scroll', () => {
-        const scrollY = window.scrollY;
-        const delta = scrollY - lastScroll;
-        lastScroll = scrollY;
-
-        if (mesh) {
-          const offset = scrollY * 0.03;
-          document.documentElement.style.setProperty('--mesh-y', `${offset}px`);
-        }
-      }, { passive: true });
-    </script>
   </body>
 </html>
