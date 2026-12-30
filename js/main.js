@@ -70,7 +70,6 @@
     };
 
     scramble();
-    titleEl.addEventListener('mouseenter', scramble);
   }
 
   const copyBtn = document.querySelector('[data-copy-email]');
